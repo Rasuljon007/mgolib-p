@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  margin: 0 auto;
+  background-color: hsl(211, 98%, 64%);
+  height: 2000px;
+}
+.portfolio {
+}
+.div-img {
+  display: flex;
+  transform: scale(1.2);
+}
+.wrapper {
+  display: flex;
+}
+
+.otam {
+  margin-top: 600px;
+}
+.paragraph{
+  font-family: cursive;
+  color: aliceblue;
+}
